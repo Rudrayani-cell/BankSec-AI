@@ -2,8 +2,13 @@
 Anomaly Detection Engine using Isolation Forest.
 
 TO BE IMPLEMENTED BY MEMBER D:
-- train() method: Fit the model on historical normal employee activity data
-- predict() method: Given an activity, return anomaly flag + confidence + reasons
+- train() method: Fit the model on historical 'normal' employee activity data.
+- predict() method: Return anomaly flag + confidence + reasons for transparency (XAI).
+
+Strategy:
+Use sklearn.ensemble.IsolationForest. This unsupervised approach is perfect for 
+insider threats because it 'isolates' unusual paths in the feature space without 
+needing millions of labeled fraud examples.
 """
 
 import numpy as np
@@ -13,13 +18,13 @@ class AnomalyDetector:
     """
     Isolation Forest based anomaly detector for employee behavior.
 
-    Features used:
-        - login_hour (0-23)
-        - session_duration_min (float)
-        - download_count (int)
-        - data_volume_mb (float)
-        - failed_logins (int)
-        - accessed_restricted (0 or 1)
+    Features used (The Behavioral Fingerprint):
+        - login_hour (0-23): Contextual time of activity.
+        - session_duration_min (float): Is the user staying longer than usual?
+        - download_count (int): Frequency of file access.
+        - data_volume_mb (float): Size of data leaving the system.
+        - failed_logins (int): Possible credential stuffing or brute force signs.
+        - accessed_restricted (0 or 1): Privilege escalation indicators.
     """
 
     def __init__(self):

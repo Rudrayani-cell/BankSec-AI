@@ -2,14 +2,16 @@
 Dynamic Risk Score Calculator.
 
 TO BE IMPLEMENTED BY MEMBER D:
-- calculate_score() method: Multi-factor weighted risk score (0-100)
+- calculate_score() method: Multi-factor weighted risk score (0-100).
 
-Weights:
-    - Anomaly detection score:  40%
-    - Off-hours activity flag:  20%
-    - Data volume deviation:    20%
-    - Failed login frequency:   10%
-    - Restricted access:        10%
+Strategic Weights:
+    - Anomaly detection score:  40% (The AI's confidence in the outlier)
+    - Off-hours activity flag:  20% (High signal for rogue actors)
+    - Data volume deviation:    20% (Direct measure of potential data theft)
+    - Failed login frequency:   10% (Security health indicator)
+    - Restricted access:        10% (Policy violation indicator)
+
+Goal: Provide 'Explainable AI' by breaking down exactly which factors led to the score.
 """
 
 
