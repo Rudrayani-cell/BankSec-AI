@@ -1,6 +1,6 @@
 # BankSec AI — Insider Threat Detection System
 
-AI-powered insider threat detection for banking institutions. Monitors employee activity, detects anomalies using ML, and alerts security teams in real time.
+HI AI-powered insider threat detection for banking institutions. Monitors employee activity, detects anomalies using ML, and alerts security teams in real time.
 
 ## Project Structure
 
