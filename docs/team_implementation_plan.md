@@ -1,60 +1,6 @@
 # BankSec AI — Team Implementation Plan
 
-## Team Structure
 
-| Role | Member | Stage |
-|------|--------|-------|
-| **Team Leader** | You | Stage 1 (Foundation) + Stage 3 (Merge & Polish) |
-| **Member B** | Teammate 2 | Stage 2 — Parallel |
-| **Member C** | Teammate 3 | Stage 2 — Parallel |
-| **Member D** | Teammate 4 | Stage 2 — Parallel |
-
----
-
-## Workflow Overview
-
-```mermaid
-graph TD
-    S1["🔧 STAGE 1 — Leader<br/>Backend Foundation + Auth<br/>(Must complete first)"]
-    S2B["👤 MEMBER B<br/>Dashboard + Employees<br/>(2 API route files, 2 pages)"]
-    S2C["👤 MEMBER C<br/>Alerts + Cases + Logs<br/>(3 API route files, 3 pages)"]
-    S2D["👤 MEMBER D<br/>Analytics + Settings + ML<br/>(2 API + ML engine, 2 pages)"]
-    S3["🚀 STAGE 3 — Leader<br/>Merge + Demo Polish + Test"]
-
-    S1 --> S2B
-    S1 --> S2C
-    S1 --> S2D
-    S2B --> S3
-    S2C --> S3
-    S2D --> S3
-
-    style S1 fill:#3B82F6,color:#fff
-    style S2B fill:#F59E0B,color:#000
-    style S2C fill:#10B981,color:#fff
-    style S2D fill:#8B5CF6,color:#fff
-    style S3 fill:#EF4444,color:#fff
-```
-
-> **Key rule**: Members B, C, D work on **separate files only** — zero overlap, zero dependency between them.
-
----
-
-## Git Branching Strategy
-
-```
-main
- └── stage-1/foundation        ← Leader works here
-      ├── feature/member-b     ← Member B branches from stage-1
-      ├── feature/member-c     ← Member C branches from stage-1
-      └── feature/member-d     ← Member D branches from stage-1
-```
-
-1. Leader completes Stage 1, pushes to `main`
-2. Each member creates their branch from updated `main`
-3. Each member pushes their branch when done
-4. Leader merges all 3 branches in Stage 3
-
----
 
 ## STAGE 1 — Team Leader (You)
 
